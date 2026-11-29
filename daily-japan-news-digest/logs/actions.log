@@ -6740,3 +6740,4 @@
 {"ts":"2026-11-29T09:12:44+09:00","level":"INFO","action":"write_output","detail":{"path":"output/20261129-090806.md","items_total":69}}
 {"ts":"2026-11-29T09:18:15+09:00","level":"INFO","action":"send_email","detail":{"recipient":"<redacted>","status":"sent","subject_date":"2026-11-29","note":"body=title_index; full digest attached as html+md; MY_EMAIL override unreadable (classifier), used session userEmail"}}
 {"ts":"2026-11-29T09:18:15+09:00","level":"INFO","action":"routine_end","detail":{"duration_seconds":609,"status":"partial_success","items_total":69,"errors_count":1887,"errors_today":13,"error_level_today":1,"email_sent":true}}
+{"ts":"2026-11-29T09:18:38+09:00","level":"INFO","action":"git_push","detail":{"branch":"main","sha":"52130eb"}}

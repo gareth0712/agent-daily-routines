@@ -6894,3 +6894,41 @@
 {"ts":"2026-12-03T09:17:53+09:00","level":"INFO","action":"send_email","detail":{"recipient":"<redacted>","status":"sent","message_id":"1a23943856bb0ff4","subject_date":"2026-12-03","note":"recipient=MY_EMAIL override; body=compact html (claude_code+pinned full, other 6 categories title-only), full html+md attached"}}
 {"ts":"2026-12-03T09:17:53+09:00","level":"INFO","action":"routine_end","detail":{"duration_seconds":591,"status":"partial_success","items_total":85,"errors_count":1961,"errors_today":20,"error_level_today":1,"email_sent":true}}
 {"ts":"2026-12-03T09:18:15+09:00","level":"INFO","action":"git_push","detail":{"branch":"main","sha":"cbce6ed"}}
+{"ts":"2026-12-04T09:07:33+09:00","level":"INFO","action":"routine_start","detail":{"date":"2026-12-04","timestamp":"20261204-090724"}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Google DeepMind Blog", "items": 0, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Zenn - Claude Code", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Zenn - Claude", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "OpenAI Blog", "items": 3, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Hugging Face Blog", "items": 2, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Qiita - ClaudeCode", "items": 4, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Google Research Blog", "items": 1, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "note - #ClaudeCode", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Zenn - AI", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:38+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Zenn - 機械学習", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Qiita - LLM", "items": 4, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Hugging Face Daily Papers (takara.ai mirror)", "items": 0, "status": 200, "url_effective": "https://l0m9dfhwc2c0qq2u.public.blob.vercel-storage.com/tldr-papers/2026-12-03.xml"}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "ITmedia AI+", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "Engadget", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "TechCrunch", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Qiita - 機械学習", "items": 4, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "NHK 主要ニュース", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "CyberAgent Developers Blog", "items": 3, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "AINOW", "items": 3, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "ITmedia ビジネス", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "ITmedia NEWS", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:39+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "The Japan Times", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:40+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "NADA News（前 CoinDesk Japan）", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:40+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "毎日新聞 速報", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:40+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "あたらしい経済", "items": 5, "status": 200}}
+{"ts": "2026-12-04T09:07:40+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "CoinPost", "items": 5, "status": 200}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"claude_code","items_summarized":15}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"us_ai_labs","items_summarized":6}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_ai","items_summarized":11}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_dev_community","items_summarized":15}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_tech","items_summarized":15}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_crypto","items_summarized":15}}
+{"ts":"2026-12-04T09:11:25+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_general","items_summarized":15}}
+{"ts":"2026-12-04T09:11:36+09:00","level":"INFO","action":"write_output","detail":{"path":"output/20261204-090724.md","items_total":92}}
+{"ts":"2026-12-04T09:12:02+09:00","level":"INFO","action":"git_commit","detail":{"step":"output","sha":"e39db6a"}}
+{"ts":"2026-12-04T09:17:21+09:00","level":"INFO","action":"send_email","detail":{"recipient":"<redacted>","status":"sent","message_id":"1a23e6975e7ad3c4","subject_date":"2026-12-04","note":"recipient=MY_EMAIL override; body=compact html (claude_code+pinned full, other 6 categories title-only), full html+md attached"}}
+{"ts":"2026-12-04T09:17:21+09:00","level":"INFO","action":"routine_end","detail":{"duration_seconds":588,"status":"success","items_total":92,"errors_count":1967,"errors_today":6,"error_level_today":0,"email_sent":true}}

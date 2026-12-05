@@ -1965,3 +1965,4 @@
 {"ts": "2026-12-04T09:08:35+09:00", "level": "WARN", "action": "fetch_article", "detail": {"category": "japan_general", "link": "https://mainichi.jp/articles/20261201/k00/00m/040/200000c", "error": "HTTP 403"}}
 {"ts": "2026-12-04T09:08:35+09:00", "level": "WARN", "action": "fetch_article", "detail": {"category": "japan_general", "link": "https://mainichi.jp/articles/20261203/k00/00m/310/063000c", "error": "HTTP 403"}}
 {"ts":"2026-12-04T09:17:21+09:00","level":"WARN","action":"send_email","detail":{"warning":"htmlBody_compacted","reason":"full html 61720 chars; sent compact body (39411 chars) with full html+md attached","subject_date":"2026-12-04"}}
+{"ts":"2026-12-05T09:18:59+09:00","level":"WARN","action":"send_email","detail":{"warning":"htmlBody_compacted","reason":"full html 62127 chars; sent compact body (39881 chars) with full html+md attached","subject_date":"2026-12-05"}}

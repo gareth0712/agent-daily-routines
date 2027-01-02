@@ -7977,3 +7977,41 @@
 {"ts":"2027-01-01T09:17:26+09:00","level":"INFO","action":"send_email","detail":{"recipient":"<redacted>","status":"sent","subject_date":"2027-01-01"}}
 {"ts":"2027-01-01T09:17:26+09:00","level":"INFO","action":"routine_end","detail":{"duration_seconds":593,"status":"success","items_total":74,"errors_count":2385,"email_sent":true}}
 {"ts":"2027-01-01T09:17:53+09:00","level":"INFO","action":"git_push","detail":{"branch":"main","sha":"187864b"}}
+{"ts":"2027-01-02T09:07:27+09:00","level":"INFO","action":"routine_start","detail":{"date":"2027-01-02","timestamp":"20270102-090720"}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Google DeepMind Blog", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Zenn - Claude Code", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Hugging Face Blog", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "OpenAI Blog", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Zenn - Claude", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "Qiita - ClaudeCode", "items": 4, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "claude_code", "source": "note - #ClaudeCode", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Google Research Blog", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Zenn - AI", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Zenn - 機械学習", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "us_ai_labs", "source": "Hugging Face Daily Papers (takara.ai mirror)", "items": 0, "status": 200, "url_effective": "https://l0m9dfhwc2c0qq2u.public.blob.vercel-storage.com/tldr-papers/2027-01-01.xml"}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "ITmedia AI+", "items": 2, "status": 200}}
+{"ts": "2027-01-02T09:07:28+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Qiita - LLM", "items": 4, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_dev_community", "source": "Qiita - 機械学習", "items": 4, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "Engadget", "items": 3, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "TechCrunch", "items": 3, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "NHK 主要ニュース", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "毎日新聞 速報", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "ITmedia ビジネス", "items": 3, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "AINOW", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_ai", "source": "CyberAgent Developers Blog", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_tech", "source": "ITmedia NEWS", "items": 1, "status": 200}}
+{"ts": "2027-01-02T09:07:29+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_general", "source": "The Japan Times", "items": 5, "status": 200}}
+{"ts": "2027-01-02T09:07:30+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "あたらしい経済", "items": 0, "status": 200}}
+{"ts": "2027-01-02T09:07:30+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "NADA News（前 CoinDesk Japan）", "items": 4, "status": 200}}
+{"ts": "2027-01-02T09:07:30+09:00", "level": "INFO", "action": "fetch_rss", "detail": {"category": "japan_crypto", "source": "CoinPost", "items": 0, "status": 200}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"claude_code","items_summarized":15}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"us_ai_labs","items_summarized":0}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_ai","items_summarized":2}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_dev_community","items_summarized":13}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_tech","items_summarized":9}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_crypto","items_summarized":4}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"summarize_category","detail":{"category":"japan_general","items_summarized":15}}
+{"ts":"2027-01-02T09:14:48+09:00","level":"INFO","action":"write_output","detail":{"path":"output/20270102-090720.md","items_total":58}}
+{"ts":"2027-01-02T09:14:49+09:00","level":"INFO","action":"git_commit","detail":{"step":"output","sha":"4d6c495"}}
+{"ts":"2027-01-02T09:21:15+09:00","level":"INFO","action":"send_email","detail":{"recipient":"<redacted>","status":"sent","subject_date":"2027-01-02"}}
+{"ts":"2027-01-02T09:21:15+09:00","level":"INFO","action":"routine_end","detail":{"duration_seconds":828,"status":"success","items_total":58,"errors_count":2399,"email_sent":true}}
